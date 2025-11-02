@@ -5,6 +5,11 @@ alwaysApply: true
 
 This project is a Chrome browser extension powered by the [Plasmo Frmaework](https://docs.plasmo.com/). The extension improves the accessibility of the NY Times Crossword game website. It is built using React and Plasmo. For styling it uses shadcn and Tailwind CSS.
 
+## Terminal
+
+- ALWAYS use `pnpm` for package management.
+- ALWAYS assume you're in a Powershell terminal unless otherwise specified.
+
 ## Documentation
 
 - Use the latest Plasmo documentation: https://docs.plasmo.com/

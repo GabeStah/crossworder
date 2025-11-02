@@ -1,5 +1,9 @@
 This is a [Plasmo extension](https://docs.plasmo.com/) project bootstrapped with [`plasmo init`](https://www.npmjs.com/package/plasmo).
 
+## Projet Status
+
+- Continue updating the `/data/default.crossword.html` file with the latest NY Times Crossword HTML structure. Shorten the file as much as possible to pass to AI agent.
+
 ## Getting Started
 
 First, run the development server:
@@ -31,3 +35,22 @@ This should create a production bundle for your extension, ready to be zipped an
 ## Submit to the webstores
 
 The easiest way to deploy your Plasmo extension is to use the built-in [bpp](https://bpp.browser.market) GitHub action. Prior to using this action however, make sure to build your extension and upload the first version to the store to establish the basic credentials. Then, simply follow [this setup instruction](https://docs.plasmo.com/framework/workflows/submit) and you should be on your way for automated submission!
+
+## Features
+
+### Planning
+
+1. [ ] Configuration UI for the extension within the Plasmo popup menu.
+
+- Configurations should be saved to the browser's local storage.
+- Multiple built-in configurations should be provided as presets and selected from a dropdown.
+- A "Custom" configuration should be provided to allow the user to adjust the UI elements manually.
+
+The configuration UI should allow the user to adjust the following UI elements:
+
+- Dark mode toggle
+- Overall grid size
+- Font size
+- Color contrast
+- Background colors for key elements (e.g. page, grid, grid cells, grid lines, clues list, active clue, etc.)
+- Text colors for key elements (e.g. grid cells, clues list, active clue, etc.)
