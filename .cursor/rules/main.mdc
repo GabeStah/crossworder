@@ -1,0 +1,52 @@
+---
+applyTo: '**'
+alwaysApply: true
+---
+
+This project is a Chrome browser extension powered by the [Plasmo Frmaework](https://docs.plasmo.com/). The extension improves the accessibility of the NY Times Crossword game website. It is built using React and Plasmo. For styling it uses shadcn and Tailwind CSS.
+
+## Documentation
+
+- Use the latest Plasmo documentation: https://docs.plasmo.com/
+- Use the latest React documentation: https://react.dev/
+- Use the latest Tailwind CSS documentation: https://tailwindcss.com/
+- Use the latest shadcn documentation: https://ui.shadcn.com/
+
+## Rules
+
+- ALWAYS use `@/*` to refer to the `src` directory for imports.
+- ALWAYS use `root/*` to refer to the project root directory for non-src imports.
+- Use the `shadcn` MCP server for installing base components, as needed.
+
+## Context
+
+There are some imported files from other projects that can get things started.
+
+- `@/lib/findClueListItemsByTitle` - Helper function
+- `@/lib/utils` - Utility functions
+- `@/types/` - Type definitions
+- `@/model/puzzle` - A `Puzzle` class model to help manage the internal pieces of the current puzzle.
+
+## Features
+
+### Reuse existing UI elements in DOM
+
+Whenever possible, modify the existing DOM elements instead of creating new ones. This includes re-styling elements such as the grid, grid cells, clues list, active clue, page background, etc.
+
+### Accessibility Enhancements
+
+1. A popup menu to adjust UI elements including:
+
+- Overall grid size
+- Font size
+- Color contrast
+- Background colors for key elements (e.g. page, grid, grid cells, grid lines, clues list, active clue, etc.)
+- Text colors for key elements (e.g. grid cells, clues list, active clue, etc.)
+
+2. Maximize grid space by hiding non-essential elements. The grid should expand to fill the available vertical space (on the left side), with the clues list on the right column.
+
+### Featured Answer entry box
+
+To maximize screen space and make use of the available width, this feature adds a new (toggleable) sticky header above the main content (above both the grid and clues list). Inside, create a horizontal entry box that mirrors/duplicates the **active** grid cells, allowing the user to view the active cell's content and edit it more easily.
+
+- The entry box should be visually distinct from the grid and clues list, with a clear background and border.
